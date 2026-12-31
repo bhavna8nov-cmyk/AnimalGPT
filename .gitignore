@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+animalgpt_output/
+*.pt
+*.pth
+*.zip
+.env
